@@ -1,19 +1,28 @@
-# Gelateria Lume
+# Vitti — Gelateria Artigianale
 
-Sito one-page elegante e responsive per una gelateria artigianale.
+Landing page elegante e responsive per **Vitti**, storica gelateria artigianale di Roma (dal 1898).
+
+## Contenuto
+- Hero editoriale con identità di marca
+- Sezione storia
+- Selezione gusti / specialità
+- Blocco esperienza con visual immersivo
+- Sezione "Dove siamo" con dati reali e link a Google Maps
+- Form contatti con validazione front-end
+
+## Dati locali (pubblici)
+- **Indirizzo:** Piazza di S. Lorenzo in Lucina, 33, 00186 Roma RM
+- **Telefono:** +39 06 687 6304
+- **Sito:** https://vitti.it/
+- **Facebook:** https://www.facebook.com/gelateriavitti/
 
 ## Stack
 - HTML statico
-- CSS moderno
+- CSS custom (responsive)
 - JavaScript vanilla
 
-## Struttura
-- `index.html` — markup della pagina
-- `styles.css` — stile e layout responsive
-- `script.js` — interazioni UI (menu mobile, form)
-
 ## Sviluppo locale
-Apri `index.html` nel browser oppure usa un server statico:
+Apri `index.html` in browser oppure avvia un server statico:
 
 ```bash
 npx serve .

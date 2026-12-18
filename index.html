@@ -3,248 +3,449 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gelateria Lume | Gelato artigianale</title>
-  <meta name="description" content="Gelateria Lume: gelato artigianale, ingredienti selezionati e sapori che raccontano la tradizione italiana. Vieni a trovarci.">
+  <title>Vitti | Gelateria Artigianale dal 1898 a Roma</title>
+  <meta name="description" content="Vitti, gelateria artigianale dal 1898 nel cuore di Roma. Gelato fatto a mano, ingredienti genuini e la dolce tradizione romana in Piazza San Lorenzo in Lucina.">
+  <meta name="theme-color" content="#F6F1E8">
+  <meta property="og:title" content="Vitti | Gelateria Artigianale dal 1898">
+  <meta property="og:description" content="La dolce tradizione romana dal 1898. Gelato artigianale fatto a mano nel cuore di Roma.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Gelateria Lume home">
-      <span class="brand-mark">L</span>
-      <span class="brand-name">Lume</span>
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="Vitti home">
+      <span class="brand-wordmark">Vitti</span>
+      <span class="brand-sub">Dal 1898</span>
     </a>
-    <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="main-nav">
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span>
     </button>
-    <nav id="main-nav" class="nav">
-      <a href="#sapori">Sapori</a>
-      <a href="#filosofia">La nostra filosofia</a>
-      <a href="#dove">Dove siamo</a>
-      <a class="nav-cta" href="#contatti">Contattaci</a>
+
+    <nav class="nav" id="main-nav" aria-label="Navigazione principale">
+      <a href="#storia" class="nav-link">La storia</a>
+      <a href="#gelati" class="nav-link">I gelati</a>
+      <a href="#esperienza" class="nav-link">L'esperienza</a>
+      <a href="#dove" class="nav-link">Dove siamo</a>
+      <a href="tel:+39066876304" class="nav-cta">
+        <span class="nav-cta-dot"></span>
+        Chiamaci
+      </a>
     </nav>
   </header>
 
   <main id="home">
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">Gelato artigianale a Milano</p>
-        <h1>Il gusto semplice,<br><em>fatto bene.</em></h1>
-        <p class="hero-lead">Ingredienti selezionati, ricette pulite e gelato mantecato ogni giorno. Un piccolo rituale di felicità, come dovrebbe essere.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#sapori">Scopri i sapori</a>
-          <a class="btn btn-ghost" href="#dove">Vieni a trovarci</a>
-        </div>
-        <div class="hero-trust">
-          <div class="trust-item">
-            <span class="trust-number">100%</span>
-            <span class="trust-label">Naturale</span>
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduzione">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>Piazza San Lorenzo in Lucina, Roma</span>
+          </p>
+          <h1 class="hero-title">
+            <span class="hero-title-line">La dolcezza</span>
+            <span class="hero-title-line hero-title-italic">di una volta.</span>
+          </h1>
+          <p class="hero-lead">
+            Dal 1898 prepariamo gelato artigianale con la stessa cura di sempre.
+            Ingredienti genuini, ricette tramandate e il piacere semplice di un gusto fatto bene.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#gelati">
+              <span>Scopri i nostri gelati</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#dove">Vieni a trovarci</a>
           </div>
-          <div class="trust-divider"></div>
-          <div class="trust-item">
-            <span class="trust-number">Ogni giorno</span>
-            <span class="trust-label">Fresco di mantecazione</span>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <div class="hero-photo-mask">
+              <img
+                src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?q=80&w=1400&auto=format&fit=crop"
+                alt="Coni di gelato artigianale preparati con cura"
+                class="hero-photo"
+                width="1200" height="1500"
+                fetchpriority="high"
+                decoding="async">
+            </div>
+            <div class="hero-stamp" aria-hidden="true">
+              <svg viewBox="0 0 200 200" class="stamp-svg">
+                <defs>
+                  <path id="stamp-circle" d="M 100, 100 m -75, 0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" />
+                </defs>
+                <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width="1"/>
+                <circle cx="100" cy="100" r="72" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.6"/>
+                <text class="stamp-text">
+                  <textPath href="#stamp-circle">GELATO ARTIGIANALE &#8226; ROMA &#8226; DAL 1898 &#8226; </textPath>
+                </text>
+                <g class="stamp-center" fill="currentColor">
+                  <text x="100" y="95" text-anchor="middle" class="stamp-v">V</text>
+                  <text x="100" y="122" text-anchor="middle" class="stamp-est">EST. 1898</text>
+                </g>
+              </svg>
+            </div>
+            <div class="hero-note">
+              <p class="hero-note-title">Fatto a mano,</p>
+              <p class="hero-note-text">ogni giorno.</p>
+            </div>
           </div>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-image-wrap">
-          <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?q=80&w=1200&auto=format&fit=crop" alt="Coni gelato artigianali preparati con cura" class="hero-image" width="1200" height="1500" fetchpriority="high">
-          <div class="hero-badge">
-            <span class="badge-top">Dal</span>
-            <span class="badge-year">2018</span>
+
+      <div class="hero-bottom">
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">1898</span>
+            <span class="stat-label">L'anno in cui tutto è iniziato</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Artigianale, senza scorciatoie</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">Roma</span>
+            <span class="stat-label">Nel cuore della città eterna</span>
           </div>
         </div>
+        <a class="scroll-hint" href="#storia" aria-label="Scorri per scoprire">
+          <span>Scorri</span>
+          <span class="scroll-line"></span>
+        </a>
       </div>
     </section>
-
-    <section class="marquee" aria-hidden="true">
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>Ingredienti naturali</span>
-        <span class="dot"></span>
-        <span>Fatto a mano</span>
-        <span class="dot"></span>
-        <span>Piccoli lotti</span>
-        <span class="dot"></span>
-        <span>Senza fretta</span>
-        <span class="dot"></span>
-        <span>Ingredienti naturali</span>
-        <span class="dot"></span>
-        <span>Fatto a mano</span>
-        <span class="dot"></span>
-        <span>Piccoli lotti</span>
-        <span class="dot"></span>
-        <span>Senza fretta</span>
-        <span class="dot"></span>
-        <span>Ingredienti naturali</span>
-        <span class="dot"></span>
-        <span>Fatto a mano</span>
-        <span class="dot"></span>
-        <span>Piccoli lotti</span>
-        <span class="dot"></span>
-        <span>Senza fretta</span>
-        <span class="dot"></span>
+        <span>Gelato artigianale</span>
+        <i></i>
+        <span>Dal 1898</span>
+        <i></i>
+        <span>Ricette tradizionali</span>
+        <i></i>
+        <span>Ingredienti genuini</span>
+        <i></i>
+        <span>Fatto a Roma</span>
+        <i></i>
+        <span>Gelato artigianale</span>
+        <i></i>
+        <span>Dal 1898</span>
+        <i></i>
+        <span>Ricette tradizionali</span>
+        <i></i>
+        <span>Ingredienti genuini</span>
+        <i></i>
+        <span>Fatto a Roma</span>
+        <i></i>
+        <span>Gelato artigianale</span>
+        <i></i>
+        <span>Dal 1898</span>
+        <i></i>
+        <span>Ricette tradizionali</span>
+        <i></i>
+        <span>Ingredienti genuini</span>
+        <i></i>
+        <span>Fatto a Roma</span>
+        <i></i>
+      </div>
+    </div>
+
+    <!-- STORIA -->
+    <section class="section story" id="storia" aria-labelledby="storia-title">
+      <div class="story-layout">
+        <div class="story-visual reveal">
+          <div class="story-photo-main">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1200&auto=format&fit=crop" alt="Interno accogliente di un caffè italiano" loading="lazy" decoding="async">
+          </div>
+          <div class="story-photo-inset">
+            <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?q=80&w=800&auto=format&fit=crop" alt="Gelato artigianale servito in coppetta" loading="lazy" decoding="async">
+          </div>
+          <div class="story-year-badge">
+            <span class="story-year-top">Dal</span>
+            <span class="story-year-num">1898</span>
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>La nostra storia</span></p>
+          <h2 class="section-title" id="storia-title">Una tradizione che<br>si gusta ancora oggi.</h2>
+          <p class="story-lead">
+            Tutto è iniziato nel 1898, quando la famiglia Vitti ha portato a Roma
+            la propria passione per il gelato artigianale. Da allora, generazione
+            dopo generazione, custodiamo lo stesso segreto: fare le cose con cura.
+          </p>
+          <p class="story-text">
+            Dalle materie prime selezionate alle ricette tramandate nel tempo,
+            ogni nostro gelato racconta un pezzo di storia romana. Oggi vi accogliamo
+            in Piazza San Lorenzo in Lucina, nel cuore della città, per offrirvi
+            un momento di dolcezza autentica.
+          </p>
+          <div class="story-signature">
+            <div class="signature-line" aria-hidden="true"></div>
+            <p class="signature-text">La famiglia Vitti</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="sapori" class="section flavors">
-      <div class="section-header">
-        <p class="eyebrow">I nostri sapori</p>
-        <h2>Pochi ingredienti.<br>Tanto carattere.</h2>
-        <p class="section-lead">Una selezione che cambia con le stagioni, preparata ogni mattina nel nostro laboratorio.</p>
+    <!-- GELATI / FLAVORS -->
+    <section class="section flavors" id="gelati" aria-labelledby="gelati-title">
+      <div class="section-heading section-heading-row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>I nostri gelati</span></p>
+          <h2 class="section-title" id="gelati-title">Sapori che parlano<br>di tradizione.</h2>
+        </div>
+        <p class="section-lead">
+          Pochi ingredienti, scelti bene. Ogni gusto nasce nel nostro laboratorio
+          con la semplicità che rende speciale il vero gelato italiano.
+        </p>
       </div>
+
       <div class="flavor-grid">
-        <article class="flavor-card">
-          <div class="flavor-image">
-            <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?q=80&w=800&auto=format&fit=crop" alt="Gelato alla vaniglia" loading="lazy">
+        <article class="flavor-card reveal">
+          <div class="flavor-media">
+            <img src="https://images.unsplash.com/photo-1633933358116-a27b902fad35?q=80&w=900&auto=format&fit=crop" alt="Gelato alla crema artigianale" loading="lazy" decoding="async">
+            <span class="flavor-index">01</span>
           </div>
-          <div class="flavor-body">
-            <p class="flavor-tag">Crema</p>
-            <h3>Vaniglia del Madagascar</h3>
-            <p>Baccelli veri, infusi lentamente per un gusto rotondo e profumato.</p>
-          </div>
-        </article>
-        <article class="flavor-card">
-          <div class="flavor-image">
-            <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?q=80&w=800&auto=format&fit=crop" alt="Gelato al pistacchio" loading="lazy">
-          </div>
-          <div class="flavor-body">
-            <p class="flavor-tag">Crema</p>
-            <h3>Pistacchio Siciliano</h3>
-            <p>Tostato a mano, intenso e naturalmente vellutato.</p>
+          <div class="flavor-info">
+            <p class="flavor-kicker">I classici</p>
+            <h3 class="flavor-name">Crema &amp; tradizione</h3>
+            <p class="flavor-desc">Pistacchio, nocciola, stracciatella e crema: i grandi classici, fatti come una volta.</p>
           </div>
         </article>
-        <article class="flavor-card">
-          <div class="flavor-image">
-            <img src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?q=80&w=800&auto=format&fit=crop" alt="Sorbetto ai frutti di bosco" loading="lazy">
+
+        <article class="flavor-card reveal">
+          <div class="flavor-media">
+            <img src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?q=80&w=900&auto=format&fit=crop" alt="Sorbetto alla frutta fresca" loading="lazy" decoding="async">
+            <span class="flavor-index">02</span>
           </div>
-          <div class="flavor-body">
-            <p class="flavor-tag">Frutta</p>
-            <h3>Fragola &amp; Basilico</h3>
-            <p>Fresco, leggero, con una nota erbacea che sorprende.</p>
+          <div class="flavor-info">
+            <p class="flavor-kicker">La frutta</p>
+            <h3 class="flavor-name">Freschezza di stagione</h3>
+            <p class="flavor-desc">Frutta selezionata al momento giusto, per sorbetti leggeri e pieni di sapore.</p>
           </div>
         </article>
-        <article class="flavor-card">
-          <div class="flavor-image">
-            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=800&auto=format&fit=crop" alt="Gelato al cioccolato" loading="lazy">
+
+        <article class="flavor-card reveal">
+          <div class="flavor-media">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=900&auto=format&fit=crop" alt="Gelato al cioccolato fondente" loading="lazy" decoding="async">
+            <span class="flavor-index">03</span>
           </div>
-          <div class="flavor-body">
-            <p class="flavor-tag">Crema</p>
-            <h3>Cioccolato Fondente</h3>
-            <p>Cacao 70%, profondo e avvolgente. Per chi non scende a compromessi.</p>
+          <div class="flavor-info">
+            <p class="flavor-kicker">Il cioccolato</p>
+            <h3 class="flavor-name">Intenso e avvolgente</h3>
+            <p class="flavor-desc">Cacao profondo, texture vellutata. Per chi ama i gusti decisi e sinceri.</p>
+          </div>
+        </article>
+
+        <article class="flavor-card reveal">
+          <div class="flavor-media">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?q=80&w=900&auto=format&fit=crop" alt="Cono gelato con gusti speciali" loading="lazy" decoding="async">
+            <span class="flavor-index">04</span>
+          </div>
+          <div class="flavor-info">
+            <p class="flavor-kicker">Le specialità</p>
+            <h3 class="flavor-name">Le nostre creazioni</h3>
+            <p class="flavor-desc">Ricette della casa e dolci della tradizione romana, preparati con passione ogni giorno.</p>
           </div>
         </article>
       </div>
     </section>
-
-    <section id="filosofia" class="section philosophy">
-      <div class="philosophy-visual">
-        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?q=80&w=1200&auto=format&fit=crop" alt="Cono gelato artigianale" loading="lazy">
+    <!-- EXPERIENCE / PULL QUOTE -->
+    <section class="experience" id="esperienza" aria-label="L'esperienza Vitti">
+      <div class="experience-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?q=80&w=1800&auto=format&fit=crop" alt="" loading="lazy" decoding="async">
+        <div class="experience-overlay"></div>
       </div>
-      <div class="philosophy-content">
-        <p class="eyebrow">La nostra filosofia</p>
-        <h2>La qualità si sente<br>al primo assaggio.</h2>
-        <p class="philosophy-text">Crediamo in un gelato onesto: poche materie prime, scelte con cura, lavorate con rispetto. Niente scorciatoie, niente aromi artificiali. Solo il tempo giusto e la passione di chi lo fa ogni giorno.</p>
-        <ul class="values-list">
-          <li>
-            <span class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21c-4.5-3-7.5-6.5-7.5-10.5a4.5 4.5 0 0 1 7.5-3.4 4.5 4.5 0 0 1 7.5 3.4c0 4-3 7.5-7.5 10.5Z"/></svg>
+      <div class="experience-inner reveal">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span>L'esperienza Vitti</span></p>
+        <p class="experience-quote">
+          Non solo gelato.
+          <span>Un piccolo rito romano.</span>
+        </p>
+        <p class="experience-text">
+          Siediti, rallenta e lasciati conquistare da un gusto autentico.
+          Da Vitti ogni dettaglio è pensato per farti sentire bene, come a casa.
+        </p>
+        <div class="experience-pillars">
+          <div class="pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3c-4.5 0-7 3.5-7 7 0 5 7 11 7 11s7-6 7-11c0-3.5-2.5-7-7-7Z"/><path d="M9.5 10.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5"/></svg>
             </span>
-            <div>
-              <strong>Ingredienti veri</strong>
-              <p>Latte fresco, frutta di stagione e materie prime tracciabili.</p>
-            </div>
-          </li>
-          <li>
-            <span class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+            <span class="pillar-text">Materie prime genuine</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 12h16M7 8h10M9 16h6"/><circle cx="12" cy="12" r="8"/></svg>
             </span>
-            <div>
-              <strong>Fatto al momento</strong>
-              <p>Mantechiamo in piccoli lotti, ogni giorno, per garantirti la massima freschezza.</p>
-            </div>
-          </li>
-          <li>
-            <span class="value-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M5 8c2-2 4-3 7-3s5 1 7 3c-2 2-4 3-7 3S7 10 5 8Zm0 8c2-2 4-3 7-3s5 1 7 3c-2 2-4 3-7 3s-5-1-7-3Z"/></svg>
+            <span class="pillar-text">Ricette della tradizione</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 21s-7-4.4-7-10.2a4 4 0 0 1 7-2.3 4 4 0 0 1 7 2.3C19 16.6 12 21 12 21Z"/></svg>
             </span>
-            <div>
-              <strong>Ricette pulite</strong>
-              <p>Senza coloranti, senza aromi artificiali. Solo ciò che serve.</p>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="quote-banner">
-      <div class="quote-inner">
-        <p class="quote-mark">“</p>
-        <blockquote>Il gelato perfetto non ha bisogno di essere complicato. Ha bisogno di essere vero.</blockquote>
-        <p class="quote-sign">— La squadra di Lume</p>
-      </div>
-    </section>
-
-    <section id="dove" class="section visit">
-      <div class="visit-content">
-        <p class="eyebrow">Dove siamo</p>
-        <h2>Passa a trovarci.</h2>
-        <p class="visit-lead">Ti aspettiamo nel cuore di Milano per una pausa dolce, fatta come si deve.</p>
-        <div class="visit-details">
-          <div class="detail">
-            <p class="detail-label">Indirizzo</p>
-            <p class="detail-value">Via dei Fiori 12<br>20121 Milano (MI)</p>
-          </div>
-          <div class="detail">
-            <p class="detail-label">Orari</p>
-            <p class="detail-value">Mar – Dom: 12:00 – 22:00<br><span class="muted">Lunedì chiuso</span></p>
-          </div>
-          <div class="detail">
-            <p class="detail-label">Telefono</p>
-            <p class="detail-value"><a href="tel:+390212345678">+39 02 1234 5678</a></p>
-          </div>
-        </div>
-      </div>
-      <div class="visit-visual">
-        <div class="visit-card">
-          <div class="visit-card-inner">
-            <p class="visit-card-label">Gelateria Lume</p>
-            <p class="visit-card-address">Via dei Fiori 12, Milano</p>
-            <div class="visit-card-line"></div>
-            <p class="visit-card-note">A pochi passi dal Duomo.<br>Ti riconosciamo dal sorriso.</p>
-            <a class="btn btn-primary btn-full" href="https://www.google.com/maps/search/?api=1&query=Via+dei+Fiori+12+Milano" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>
+            <span class="pillar-text">Fatto con passione</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contatti" class="section contact">
-      <div class="contact-inner">
-        <div class="contact-header">
-          <p class="eyebrow">Contatti</p>
-          <h2>Scrivici o prenota<br>per un evento.</h2>
-          <p class="section-lead">Catering, compleanni o una semplice domanda: siamo felici di sentirti.</p>
+    <!-- DOVE SIAMO -->
+    <section class="section visit" id="dove" aria-labelledby="dove-title">
+      <div class="visit-layout">
+        <div class="visit-content reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>Dove siamo</span></p>
+          <h2 class="section-title" id="dove-title">Ti aspettiamo<br>nel cuore di Roma.</h2>
+          <p class="visit-lead">
+            Vieni a trovarci in Piazza San Lorenzo in Lucina, a due passi da Via del Corso.
+            Una pausa dolce, proprio dove Roma è più bella.
+          </p>
+
+          <div class="visit-details">
+            <div class="detail-block">
+              <p class="detail-label">Indirizzo</p>
+              <p class="detail-value">
+                Piazza di S. Lorenzo in Lucina, 33<br>
+                <span class="detail-muted">00186 Roma RM</span>
+              </p>
+            </div>
+            <div class="detail-block">
+              <p class="detail-label">Orari</p>
+              <p class="detail-value">
+                Tutti i giorni<br>
+                <span class="detail-muted">7:00 – 00:00</span>
+              </p>
+            </div>
+            <div class="detail-block">
+              <p class="detail-label">Telefono</p>
+              <p class="detail-value">
+                <a class="detail-link" href="tel:+39066876304">+39 06 687 6304</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Piazza+di+S.+Lorenzo+in+Lucina+33+Roma" target="_blank" rel="noopener noreferrer">
+              <span>Apri in Maps</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="tel:+39066876304">Chiamaci</a>
+          </div>
         </div>
+
+        <div class="visit-visual reveal">
+          <div class="visit-card">
+            <div class="visit-card-top">
+              <p class="visit-card-name">Vitti</p>
+              <p class="visit-card-since">Gelateria Artigianale &bull; Dal 1898</p>
+            </div>
+            <div class="visit-card-map">
+              <div class="map-graphic" aria-hidden="true">
+                <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mappa stilizzata">
+                  <defs>
+                    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+                      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#DCD5C9" stroke-width="0.6"/>
+                    </pattern>
+                  </defs>
+                  <rect width="600" height="420" fill="#F2EDE4"/>
+                  <rect width="600" height="420" fill="url(#grid)"/>
+                  <!-- streets -->
+                  <path d="M-10 250 C 120 240, 220 200, 320 210 S 500 260, 620 230" fill="none" stroke="#E6E0D5" stroke-width="26" stroke-linecap="round"/>
+                  <path d="M280 -10 L260 180 L340 260 L320 440" fill="none" stroke="#E6E0D5" stroke-width="22"/>
+                  <path d="M-10 340 L200 320 L420 340 L620 300" fill="none" stroke="#E8E2D8" stroke-width="14"/>
+                  <path d="M120 -10 L160 160 L120 440" fill="none" stroke="#E8E2D8" stroke-width="14"/>
+                  <path d="M420 -10 L400 150 L480 250 L460 440" fill="none" stroke="#E8E2D8" stroke-width="14"/>
+                  <!-- park/block -->
+                  <ellipse cx="360" cy="130" rx="70" ry="45" fill="#DCE5D8" opacity="0.9"/>
+                  <ellipse cx="360" cy="130" rx="45" ry="28" fill="none" stroke="#C8D6C2" stroke-width="1"/>
+                  <!-- river hint -->
+                  <path d="M-10 100 C 80 120, 140 80, 220 90 S 340 130, 420 110" fill="none" stroke="#C9D8D8" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+                  <!-- blocks -->
+                  <rect x="185" y="155" width="45" height="35" rx="2" fill="#EAE5DB"/>
+                  <rect x="440" y="170" width="55" height="40" rx="2" fill="#EAE5DB"/>
+                  <rect x="70" y="270" width="60" height="35" rx="2" fill="#EAE5DB"/>
+                  <!-- pin -->
+                  <g transform="translate(300, 210)">
+                    <ellipse cx="0" cy="34" rx="18" ry="5" fill="#6F7F6A" opacity="0.18"/>
+                    <path d="M0-28c-13 0-24 10.5-24 23.5C-24 12 0 34 0 34s24-22 24-38.5C24-17.5 13-28 0-28Z" fill="#6F7F6A"/>
+                    <circle cx="0" cy="-4" r="9" fill="#F6F1E8"/>
+                    <text x="0" y="1" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="600" fill="#6F7F6A">V</text>
+                  </g>
+                  <!-- label -->
+                  <g transform="translate(336, 188)">
+                    <rect x="0" y="0" width="150" height="44" rx="3" fill="#FBF8F2" stroke="#DDD6C9" stroke-width="1"/>
+                    <text x="14" y="18" font-family="Georgia,serif" font-size="13" fill="#2C2A27">Piazza S. Lorenzo</text>
+                    <text x="14" y="33" font-family="Arial,sans-serif" font-size="9" fill="#7A766F" letter-spacing="1">IN LUCINA, ROMA</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <div class="visit-card-bottom">
+              <div class="visit-card-address">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6-7-10.5a7 7 0 1 1 14 0C19 15 12 21 12 21Z" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="1.3"/></svg>
+                <span>P.za di S. Lorenzo in Lucina, 33 &middot; Roma</span>
+              </div>
+              <a class="visit-card-link" href="https://www.google.com/maps/search/?api=1&query=Piazza+di+S.+Lorenzo+in+Lucina+33+Roma" target="_blank" rel="noopener noreferrer">Indicazioni <span aria-hidden="true">&nearr;</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATTI / CTA -->
+    <section class="section contact" id="contatti" aria-labelledby="contatti-title">
+      <div class="contact-layout reveal">
+        <div class="contact-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>Contattaci</span></p>
+          <h2 class="section-title" id="contatti-title">Un evento, una domanda,<br>o semplicemente voglia di gelato.</h2>
+          <p class="section-lead">
+            Scrivici o chiamaci: saremo felici di aiutarti. Per torte, eventi e occasioni speciali,
+            prepariamo qualcosa su misura per te.
+          </p>
+          <div class="contact-direct">
+            <a class="contact-direct-item" href="tel:+39066876304">
+              <span class="contact-direct-label">Telefono</span>
+              <span class="contact-direct-value">+39 06 687 6304</span>
+            </a>
+            <a class="contact-direct-item" href="mailto:info@vitti.it">
+              <span class="contact-direct-label">Email</span>
+              <span class="contact-direct-value">info@vitti.it</span>
+            </a>
+          </div>
+        </div>
+
         <form class="contact-form" id="contact-form" novalidate>
           <div class="form-row">
             <label class="field">
-              <span>Nome</span>
-              <input type="text" name="name" placeholder="Il tuo nome" required>
+              <span class="field-label">Nome</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Il tuo nome" required>
             </label>
             <label class="field">
-              <span>Email</span>
-              <input type="email" name="email" placeholder="nome@email.it" required>
+              <span class="field-label">Telefono o email</span>
+              <input type="text" name="contact" autocomplete="email" placeholder="Come possiamo ricontattarti" required>
             </label>
           </div>
           <label class="field">
-            <span>Messaggio</span>
-            <textarea name="message" rows="4" placeholder="Come possiamo aiutarti?" required></textarea>
+            <span class="field-label">Messaggio</span>
+            <textarea name="message" rows="5" placeholder="Raccontaci di cosa hai bisogno..." required></textarea>
           </label>
           <div class="form-footer">
-            <p class="form-note">Rispondiamo di solito entro 24 ore.</p>
-            <button type="submit" class="btn btn-primary">Invia messaggio</button>
+            <p class="form-note">Ti risponderemo il prima possibile.</p>
+            <button type="submit" class="btn btn-primary">
+              <span>Invia messaggio</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </div>
           <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
         </form>
@@ -252,44 +453,60 @@
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="footer-main">
       <div class="footer-brand">
-        <div class="brand">
-          <span class="brand-mark">L</span>
-          <span class="brand-name">Lume</span>
+        <div class="footer-logo">
+          <span class="footer-wordmark">Vitti</span>
+          <span class="footer-sub">Gelateria Artigianale &bull; Dal 1898</span>
         </div>
-        <p>Gelato artigianale fatto con cura,<br>ogni giorno a Milano.</p>
+        <p class="footer-tagline">La dolce tradizione romana,<br>una coppetta alla volta.</p>
+        <div class="footer-socials">
+          <a class="social-link" href="https://www.facebook.com/gelateriavitti/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M18 3h-3a5 5 0 0 0-5 5v3H7v4h3v6h4v-6h3.5l.5-4H14V8a1 1 0 0 1 1-1h3V3Z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/vitti_roma/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
       </div>
-      <div class="footer-cols">
+
+      <div class="footer-nav">
         <div class="footer-col">
-          <p class="footer-label">Visita</p>
-          <p>Via dei Fiori 12<br>20121 Milano</p>
+          <p class="footer-label">Gelateria</p>
+          <ul>
+            <li><a href="#storia">La storia</a></li>
+            <li><a href="#gelati">I gelati</a></li>
+            <li><a href="#esperienza">L'esperienza</a></li>
+            <li><a href="#dove">Dove siamo</a></li>
+          </ul>
         </div>
         <div class="footer-col">
-          <p class="footer-label">Orari</p>
-          <p>Mar – Dom<br>12:00 – 22:00</p>
+          <p class="footer-label">Vieni a trovarci</p>
+          <p class="footer-text">
+            Piazza di S. Lorenzo in Lucina, 33<br>
+            00186 Roma RM
+          </p>
+          <p class="footer-text footer-text-spaced">
+            <span class="footer-muted">Tutti i giorni</span><br>
+            7:00 – 00:00
+          </p>
         </div>
         <div class="footer-col">
           <p class="footer-label">Contatti</p>
-          <p><a href="tel:+390212345678">+39 02 1234 5678</a><br><a href="mailto:ciao@gelaterialume.it">ciao@gelaterialume.it</a></p>
-        </div>
-        <div class="footer-col">
-          <p class="footer-label">Seguici</p>
-          <div class="socials">
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
-            </a>
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 3h-3a5 5 0 0 0-5 5v3H7v4h3v6h4v-6h3.5l.5-4H14V8a1 1 0 0 1 1-1h3V3Z"/></svg>
-            </a>
-          </div>
+          <p class="footer-text">
+            <a href="tel:+39066876304">+39 06 687 6304</a><br>
+            <a href="mailto:info@vitti.it">info@vitti.it</a>
+          </p>
+          <a class="footer-map-link" href="https://www.google.com/maps/search/?api=1&query=Piazza+di+S.+Lorenzo+in+Lucina+33+Roma" target="_blank" rel="noopener noreferrer">Apri su Google Maps <span aria-hidden="true">&nearr;</span></a>
         </div>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <p>&copy; 2026 Gelateria Lume. Tutti i diritti riservati.</p>
-      <p class="footer-credit">Fatto con cura a Milano.</p>
+      <p>&copy; 2026 Vitti. Tutti i diritti riservati.</p>
+      <p class="footer-note">Piazza San Lorenzo in Lucina, Roma</p>
     </div>
   </footer>
 
